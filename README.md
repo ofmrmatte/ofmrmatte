@@ -28,19 +28,11 @@ No desenvolvimento, utilizo ferramentas de inteligência artificial como apoio �
 
 ## Projetos em destaque
 
-### MF Stream — Filmes, séries e TV ao vivo
+### ARCHI
 
-Aplicativo responsivo com autenticação por conta, até cinco perfis, progresso salvo em banco, controle parental e player com controles integrados. Código independente em [apps/mf-stream](apps/mf-stream), com instruções de publicação em [DEPLOY_RAILWAY.md](apps/mf-stream/DEPLOY_RAILWAY.md). A configuração privada da lista e os bancos locais não são versionados. A publicação do streaming usa o ramo `mf-stream-deploy`, separado da aplicação Next.js do portfólio em `main`.
+**Protótipo de plataforma modular para gestão operacional**
 
-![Acesso ao MF Stream](public/projects/mf-stream.png)
-
-### ALC ARCHI
-
-**Plataforma corporativa · Identidade · Setores · SSO**
-
-Central de gestão e acesso da ALC com identidade compartilhada, MFA, sessões revogáveis e permissões por setor. O ARCHI organiza os subsistemas corporativos em uma central de identidade e acesso. Prevenção de Perdas e Atendimento fazem parte desse conjunto, preservando serviços próprios até a homologação do SSO.
-
-**Subsistemas e áreas:** Identidade e Acessos (operacional); Administrativo (SSO ativo e backend a homologar); RH (em preparação); Frotas, GR, Monitoramento, Operação e Captação (telas propostas); Financeiro e Fiscal (aplicativos independentes com implantação a homologar); Prevenção de Perdas e Atendimento (existentes, com entrada no ARCHI planejada).
+Projeto independente que reúne módulos administrativos e operacionais em uma interface comum. O protótipo explora autenticação, controle de acesso por perfil e integração de módulos, incluindo prevenção de perdas e atendimento.
 
 ### MLDDS — Automação de Processos Logísticos
 
