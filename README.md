@@ -1,30 +1,22 @@
 # Matheus Ferreira Folgado
 
-### Administrador · Sistemas e Automação com IA · Requisitos, Processos e Engenharia de Software
+### Administração · Gestão de processos · Tecnologia
 
-Atuo na interseção entre negócio, operações e tecnologia, transformando necessidades operacionais em requisitos, fluxos, automações e sistemas.
+Bacharel em Administração, com mais de três anos de experiência em rotinas administrativas, atendimento e suporte a operações. Em logística de última milha, trabalhei com análise de pré-faturamento, roteirização, acompanhamento de motoristas, prevenção de perdas e indicadores operacionais.
 
-Sou administrador com experiência em gestão administrativa, prevenção de perdas, análise operacional, indicadores e melhoria de processos. Também atuo na criação e evolução de sistemas, dashboards e automações voltados a processos administrativos e logísticos.
+Em projetos independentes, desenvolvo sistemas, integro dados e automatizo rotinas administrativas e logísticas. Curso pós-graduação em Inteligência Artificial para Devs.
 
-No desenvolvimento, utilizo ferramentas de inteligência artificial como apoio à implementação, revisão e evolução de código. Minha atuação concentra-se principalmente no levantamento de requisitos, definição de regras de negócio, desenho de fluxos, validação funcional, testes, identificação de falhas, integração de dados e direcionamento da evolução das soluções.
+## Experiência profissional
 
-## Stack presente nos projetos
+- **Auxiliar Administrativo I | Transporte e logística:** análise de pré-faturamento, fretes, descontos e divergências; acompanhamento de rotas, bases e motoristas; suporte a fechamentos e melhoria de processos.
+- **Assistente de Atendimento | Área Azul:** atendimento multicanal, validação documental, abertura e fechamento de loja, lançamentos no TOTVS e classificação de centros de custo.
+- **Estágio Administrativo | Prefeitura de São Sebastião:** organização de documentos, atualização de bases de dados, atendimento telefônico e apoio a diferentes setores.
 
-`TypeScript` · `JavaScript` · `React` · `Next.js` · `Node.js` · `C#` · `.NET` · `SQL` · `PostgreSQL` · `Supabase` · `HTML/CSS` · `Git/GitHub` · `Railway` · `Motion`
+## Competências e tecnologias
 
-### Competências aplicadas
-
-- Levantamento de requisitos
-- Definição e modelagem de regras de negócio
-- Desenho de processos e fluxos
-- Testes e validação funcional de software
-- Identificação de falhas e evolução de produto
-- Automação de processos
-- Integração de sistemas e APIs REST
-- Análise operacional e indicadores (KPIs)
-- Gestão e melhoria de processos
-- Desenvolvimento assistido por IA
-- Git/GitHub e acompanhamento de deploy
+- **Gestão e operações:** Excel, Google Sheets, TOTVS, Wickos, análise de dados, indicadores (KPIs), requisitos e regras de negócio.
+- **Desenvolvimento e dados:** JavaScript, TypeScript, React, Next.js, Node.js, C#/.NET, HTML, CSS, Tailwind CSS, SQL, PostgreSQL, Supabase e APIs REST.
+- **Qualidade e infraestrutura:** Git/GitHub, GitHub Actions, Vitest, Playwright, CI/CD, Railway, Vercel e desenvolvimento assistido por IA.
 
 ## Projetos em destaque
 
@@ -58,40 +50,16 @@ A direção visual do portfólio é editorial, em grafite e prata, com um escrit
 
 A logo principal do Hero mantém o tamanho original de 440 px no desktop, 290 px no tablet e 230 px no celular, preservando a proporção e sem animação de subida. Após o contato, `#imersao` deixa a aproximação da estação visível sem cartões sobre os monitores. A seção `#escritorio` oferece 160svh para o encerramento: câmera estabilizada, escritório em tela cheia, cabeçalho oculto e uma assinatura institucional discreta.
 
-Os trabalhos independentes em destaque continuam sendo ARCHI, MLDDS e o site institucional da ALC. Prevenção de Perdas e Atendimento são apresentados dentro do ARCHI. Não há alegações de resultados quantitativos não auditados.
-
 Para atualizar a cena, execute `npm run build:office`, versione o código e a saída juntos e rode `npm run lint` e `npm run build`. O Railway continua construindo somente o aplicativo Next na raiz. Detalhes em [integrations/office-background/INTEGRATION.md](integrations/office-background/INTEGRATION.md). Os créditos dos assets ficam acessíveis pelo rodapé, em `/office/ASSET_CREDITS.md`.
 
-## Como trabalho nos projetos
+## Formação acadêmica
 
-Utilizo ferramentas de inteligência artificial como apoio à implementação, análise, refatoração e evolução de código.
+- **Bacharelado em Administração** | Centro Universitário FAM, concluído em junho de 2026.
+- **Pós-graduação em Inteligência Artificial para Devs** | Faculdade Unyleya, em andamento desde setembro de 2026.
 
-Minha participação envolve principalmente:
+## Idiomas
 
-- transformar necessidades operacionais em requisitos de software;
-- definir comportamentos, regras de negócio e critérios de aceitação;
-- desenhar e validar fluxos;
-- testar funcionalidades e identificar inconsistências;
-- direcionar correções e melhorias;
-- acompanhar integrações de dados, banco de dados e APIs;
-- validar builds, deploys e evolução contínua dos produtos.
-
-## Formação
-
-### Pós-Graduação Lato Sensu — Engenharia de Software
-**Universidade de Uberaba (Uniube)**
-
-Formação voltada a fundamentos de Engenharia de Software, ciclo de vida, engenharia de requisitos, gerenciamento de projetos, métodos ágeis, testes e qualidade de software.
-
-### Pós-Graduação Lato Sensu — Inteligência Artificial para Devs
-**Faculdade Unyleya**
-
-Formação em Machine Learning, Deep Learning, NLP, engenharia de dados para IA, MLOps e aplicações de IA generativa.
-
-### Bacharel em Administração
-**Centro Universitário FAM** · 02/2022 – 06/2026
-
-Formação voltada à gestão empresarial, processos, finanças, pessoas, operações, planejamento e tomada de decisão.
+Português nativo. Espanhol e inglês: leitura e escrita técnica, com conversação em desenvolvimento.
 
 ## Contato
 
