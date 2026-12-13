@@ -36,7 +36,7 @@ Solução desktop integrada para automação de processos logísticos, com aplic
 
 ### Site ALC & Pereira Filho
 
-Portal institucional multipágina de logística.
+Protótipo de um site institucional para a transportadora, pensado como proposta para substituir o site da empresa. O projeto não teve continuidade e permaneceu na fase de protótipo.
 
 ## Experiência visual do portfólio
 
