@@ -36,7 +36,7 @@ Aplicación de escritorio para automatizar procesos logísticos, aplicar reglas 
 
 ### Sitio web de ALC & Pereira Filho
 
-Portal institucional de varias páginas para el sector logístico.
+Prototipo de un sitio web institucional para la empresa de transporte, concebido como propuesta para sustituir su página web. El proyecto no siguió adelante y quedó en fase de prototipo.
 
 ## Diseño y funcionamiento del portafolio
 
