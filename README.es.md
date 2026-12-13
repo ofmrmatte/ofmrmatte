@@ -18,17 +18,9 @@ Desarrollé paneles para comparar registros y seguir indicadores de prevención 
 
 Prototipo independiente de una plataforma de gestión operativa. Reúne la atención al cliente y la prevención de pérdidas en una interfaz común, con autenticación y permisos por perfil.
 
-### MLDDS — Automatización logística
+### AutoDDS — Automatización logística
 
 Creé una aplicación de escritorio en C# y .NET 8, con interfaz WPF, que integra datos, aplica reglas de validación y facilita la planificación de rutas. Las versiones y los metadatos de actualización están disponibles en el [canal público de distribución](https://github.com/ofmrmatte/MLDDS-Releases).
-
-### Sitio web de ALC & Pereira Filho
-
-Prototipo de un sitio web institucional para la empresa de transporte, concebido como propuesta para sustituir su página web. El proyecto no siguió adelante y quedó en fase de prototipo.
-
-## Código y documentación
-
-- [Integración de la escena 3D](integrations/office-background/INTEGRATION.md) · Documentación técnica del portafolio.
 
 ## Experiencia profesional
 
