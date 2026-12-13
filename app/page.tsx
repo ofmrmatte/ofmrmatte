@@ -6,7 +6,6 @@ import {
   Brain,
   Briefcase,
   CheckCircle,
-  Code,
   Database,
   EnvelopeSimple,
   GithubLogo,
@@ -32,17 +31,21 @@ const navItems = [
 const featuredProjects = [
   {
     id: "prevencao",
-    name: "ALC Prevenção de Perdas",
-    category: "INTELIGÊNCIA OPERACIONAL",
-    description: "Sistema para apoiar a análise de perdas operacionais e tratativas de PNR. Organiza ocorrências, evidências, regras de negócio e acompanhamento de pendências, com foco em controle e rastreabilidade.",
-    stack: ["PNR", "Rastreabilidade", "Regras de negócio", "Painéis operacionais"]
+    name: "Plataforma de análise operacional",
+    category: "ANÁLISE DE DADOS",
+    visualLabel: "INDICADORES",
+    Icon: Database,
+    description: "Desenvolvi painéis para conciliar registros e acompanhar indicadores de prevenção de perdas.",
+    stack: ["PostgreSQL", "Supabase", "Next.js", "TypeScript"]
   },
   {
     id: "atendimento",
-    name: "ALC Atendimento",
-    category: "CENTRAL DE ATENDIMENTO",
-    description: "Central para organizar demandas e tratativas operacionais, com filas de atendimento, registros de interações, evidências e comunicação via WhatsApp para acompanhamento das solicitações.",
-    stack: ["Atendimento", "WhatsApp", "Evidências", "Fluxos operacionais"]
+    name: "ARCHI",
+    category: "PROTÓTIPO INDEPENDENTE",
+    visualLabel: "GESTÃO OPERACIONAL",
+    Icon: Briefcase,
+    description: "Protótipo de uma plataforma que reúne atendimento e prevenção de perdas, com autenticação e permissões por perfil.",
+    stack: ["Autenticação", "Controle de acesso", "Integração de módulos"]
   }
 ] as const;
 
@@ -82,40 +85,15 @@ const education = [
     type: "Graduação",
     degree: "Administração",
     place: "Centro Universitário FAM",
-    detail: "Visão de negócio, estratégia, operações e melhoria contínua.",
+    detail: "Concluída em junho de 2026.",
     Icon: GraduationCap
-  },
-  {
-    type: "Pós-graduação",
-    degree: "Engenharia de Software",
-    place: "Universidade de Uberaba · Uniube",
-    detail: "Requisitos, arquitetura, processos, testes e qualidade de software.",
-    Icon: Code
   },
   {
     type: "Pós-graduação",
     degree: "Inteligência Artificial para Devs",
     place: "Faculdade Unyleya",
-    detail: "Machine Learning, NLP, engenharia de dados, GenAI e LLMs.",
+    detail: "Em andamento desde setembro de 2026.",
     Icon: Brain
-  }
-] as const;
-
-const archiGroups = [
-  {
-    name: "Núcleo e gestão",
-    subtitle: "Identidade, governança e administração da operação",
-    systems: ["Identidade e acessos", "Administrativo", "Recursos Humanos (RH)", "Financeiro", "Fiscal"]
-  },
-  {
-    name: "Operação e controle",
-    subtitle: "Áreas setoriais com implantação gradual",
-    systems: ["Frotas", "Gerenciamento de Risco (GR)", "Monitoramento", "Operação", "Captação"]
-  },
-  {
-    name: "Subsistemas conectados",
-    subtitle: "Aplicações existentes com integração central em homologação",
-    systems: ["Prevenção de Perdas", "Atendimento"]
   }
 ] as const;
 
@@ -190,10 +168,10 @@ export default function Page() {
       <section className="hero" aria-labelledby="hero-title">
         <div className="container hero-inner">
           <div className="hero-content">
-            <div className="hero-kicker"><span className="pulse-dot" /> SISTEMAS / PROCESSOS / IA APLICADA</div>
+            <div className="hero-kicker"><span className="pulse-dot" /> PROCESSOS / DADOS / SOFTWARE</div>
             <div className="hero-eyebrow-hint"><span>✦</span> PROJETOS REAIS · SOLUÇÕES DIGITAIS</div>
             <KineticHeroTitle />
-            <p className="hero-description">Transformo necessidades operacionais em sistemas, automações e experiências digitais. Da regra de negócio à validação da solução — conectando processos, dados e engenharia de software.</p>
+            <p className="hero-description">Gestão de processos, análise de dados e desenvolvimento de software para reduzir o trabalho manual e melhorar a qualidade das informações.</p>
             <div className="hero-actions">
               <Button asChild size="lg" className="btn-primary"><a href="#projetos">Explorar projetos <ArrowUpRight size={19} weight="bold" /></a></Button>
               <Button asChild size="lg" variant="outline" className="btn-secondary"><a href="#sobre">Conheça minha atuação <ArrowDown size={19} /></a></Button>
@@ -242,9 +220,8 @@ export default function Page() {
           <Reveal className="about-right" delay={0.1}>
             <div className="about-overline"><span className="dot-square" /> PERFIL PROFISSIONAL</div>
             <PortfolioTypingText text="Entender a operação." highlight="Construir a solução." />
-            <p className="about-lead">Sou <strong>administrador formado pela FAM</strong>, com experiência em gestão administrativa, atendimento, operações logísticas e desenvolvimento de soluções digitais. Minha atuação combina conhecimento dos processos reais com requisitos, automação e engenharia de software.</p>
-            <p>Atualmente trabalho na <strong>ALC &amp; Pereira Filho Transportes</strong>, em administração e operações: prevenção de perdas, PNRs, pré-faturamento, rotas, motoristas e indicadores. Também participo da criação e evolução de sistemas internos, dashboards e integrações que apoiam essas rotinas.</p>
-            <p>Desenvolvo com <strong>React, Next.js, TypeScript, Node.js, C#/.NET e PostgreSQL</strong>, utilizando IA como apoio ao desenvolvimento, à revisão e aos testes. Sigo em formação continuada nas áreas de Engenharia de Software e Inteligência Artificial para Devs.</p>
+            <p className="about-lead">Gosto de entender como o trabalho acontece no dia a dia, onde surge o retrabalho e de quais informações as pessoas precisam para tomar decisões. Minha formação em Administração e minha experiência em operações orientam a forma como desenvolvo software.</p>
+            <p>Nos meus projetos independentes, parto das regras de negócio para definir o que vale a pena automatizar e quais dados precisam ser integrados. Meu objetivo é reduzir o trabalho manual e tornar as informações mais confiáveis para quem usa o sistema.</p>
             <div className="about-pill-row" aria-label="Áreas de atuação"><span>Processos &amp; requisitos</span><span>Sistemas &amp; integrações</span><span>Automação &amp; IA</span></div>
           </Reveal>
         </div>
@@ -256,8 +233,8 @@ export default function Page() {
             </div>
             <div className="about-career-list">
               <div className="about-career-row">
-                <span className="about-career-date">02/2026 — ATUAL</span>
-                <div><strong>ALC &amp; Pereira Filho Transportes</strong><span>Auxiliar Administrativo I · Sistemas, Automação e Operações</span></div>
+                <span className="about-career-date">02/2026 — 12/2026</span>
+                <div><strong>ALC &amp; Pereira Filho Transportes</strong><span>Auxiliar Administrativo I</span></div>
               </div>
               <div className="about-career-row">
                 <span className="about-career-date">06/2025 — 01/2026</span>
@@ -274,21 +251,19 @@ export default function Page() {
 
       <section id="projetos" className="section section-projects">
         <div className="container">
-          <SectionHeading index="02" label="TRABALHOS SELECIONADOS" title="Projetos que saíram do contexto e viraram solução." description="Sistemas concebidos para operações e necessidades concretas. Explore a arquitetura, os fluxos e as tecnologias envolvidas." />
+          <SectionHeading index="02" label="PORTFÓLIO" title="Projetos independentes" description="Ferramentas para conciliar dados, acompanhar indicadores e automatizar rotinas." />
           <SpotlightGrid className="showcase-grid">
             {featuredProjects.map((project, index) => (
               <div className="showcase-half" key={project.id}>
                 <Card className={`showcase-card showcase-secondary alc-case-card alc-case-card--${project.id}`} data-spotlight-card>
                   <div className="alc-case-visual" aria-hidden="true">
-                    <div className="alc-case-topline"><span>MF / SISTEMAS ALC</span><span>CASO 0{index + 1}</span></div>
+                    <div className="alc-case-topline"><span>MF / PROJETOS</span><span>CASO 0{index + 1}</span></div>
                     <div className="alc-case-center">
                       <span className="alc-case-emblem">
-                        {project.id === "prevencao" ? <CheckCircle size={43} weight="thin" /> : <EnvelopeSimple size={43} weight="thin" />}
+                        <project.Icon size={43} weight="thin" />
                       </span>
-                      <strong>{project.id === "prevencao" ? "PREVENÇÃO" : "ATENDIMENTO"}</strong>
-                      <span>{project.id === "prevencao" ? "PERDAS / PNR" : "CENTRAL OPERACIONAL"}</span>
+                      <strong>{project.visualLabel}</strong>
                     </div>
-                    <div className="alc-case-footline"><span>PROCESSOS & SOFTWARE</span><span>ALC</span></div>
                   </div>
                   <CardContent className="showcase-secondary-copy">
                     <div className="showcase-number"><span>PROJETO 0{index + 1}</span><span>{project.category}</span></div>
@@ -306,20 +281,18 @@ export default function Page() {
                   <CardContent className="showcase-copy">
                     <div className="showcase-number"><span>PROJETO 03</span><span>DESKTOP / LOGÍSTICA</span></div>
                     <span className="showcase-small-kicker">AUTOMAÇÃO / ROTEIRIZAÇÃO / PROCESSOS</span>
-                    <h3>MLDDS</h3>
-                    <p>Automação e roteirização de processos logísticos, com regras de negócio, validações e rastreabilidade.</p>
-                    <StackTags items={["C#", ".NET 8", "WPF", "Automação"]} />
+                    <h3>AutoDDS</h3>
+                    <p>Aplicação desktop que integra dados, aplica regras de validação e apoia o planejamento de rotas.</p>
+                    <StackTags items={["C#", ".NET 8", "WPF"]} />
+                    <a className="footer-secondary-link" href="https://github.com/ofmrmatte/MLDDS-Releases/releases">Versões públicas do AutoDDS <ArrowUpRight size={17} aria-hidden="true" /></a>
                   </CardContent>
-                  <div className="system-preview system-preview-real" style={{ height: "100%", minHeight: 340 }}>
-                    <Image
-                      src="/projects/mldds.png"
-                      alt="Interface real do MLDDS, sistema desktop de automação logística e roteirização"
-                      fill
-                      sizes="(max-width: 850px) 100vw, 50vw"
-                      className="mldds-real-screenshot"
-                    />
-                    <div className="mldds-image-shade" aria-hidden="true" />
-                    <span className="actual-screenshot-tag"><span /> INTERFACE REAL / MLDDS</span>
+                  <div className="alc-case-visual" aria-hidden="true">
+                    <div className="alc-case-topline"><span>MF / PROJETOS</span><span>CASO 03</span></div>
+                    <div className="alc-case-center">
+                      <span className="alc-case-emblem"><Robot size={43} weight="thin" /></span>
+                      <strong>AUTOMAÇÃO</strong>
+                      <span>INTEGRAÇÃO DE DADOS E VALIDAÇÃO</span>
+                    </div>
                   </div>
                 </div>
               </Card>
@@ -378,7 +351,7 @@ export default function Page() {
 
       <section id="formacao" className="section section-education">
         <div className="container">
-          <SectionHeading index="05" label="JORNADA ACADÊMICA" title="Uma base de gestão. Uma direção em tecnologia." description="Formações complementares que aproximam estratégia, engenharia de software e inteligência artificial aplicada." />
+          <SectionHeading index="05" label="JORNADA ACADÊMICA" title="Uma base de gestão. Uma direção em tecnologia." description="Graduação em Administração e pós-graduação em Inteligência Artificial para Devs." />
           <div className="education-grid">
             {education.map(({ type, degree, place, detail, Icon }, index) => (
               <div key={degree}>

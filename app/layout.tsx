@@ -24,9 +24,9 @@ const siteUrl = "https://ofmrmatte-production.up.railway.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Matheus Ferreira Folgado | Processos, Software e IA aplicada",
+  title: "Matheus Ferreira Folgado | Gestão de processos, dados e software",
   description:
-    "Portfólio de Matheus Ferreira Folgado. Conheça os projetos MLDDS, ALC Prevenção de Perdas e ALC Atendimento, com foco em logística, processos operacionais, automação e software.",
+    "Portfólio de Matheus Ferreira Folgado. Projetos independentes em análise de dados, gestão operacional e automação, incluindo ARCHI e AutoDDS.",
   alternates: {
     canonical: "/"
   },
@@ -41,9 +41,9 @@ export const metadata: Metadata = {
     }
   },
   openGraph: {
-    title: "Matheus Ferreira Folgado | Processos, Software e IA aplicada",
+    title: "Matheus Ferreira Folgado | Gestão de processos, dados e software",
     description:
-      "Projetos em sistemas corporativos, logística, automação, integração de dados e IA aplicada.",
+      "Projetos independentes de análise de dados, gestão operacional e automação.",
     url: siteUrl,
     siteName: "Matheus Ferreira Folgado",
     locale: "pt_BR",
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
         url: "/og.png",
         width: 1200,
         height: 630,
-        alt: "Matheus Ferreira Folgado - Engenharia de Software, Sistemas e IA aplicada"
+        alt: "Matheus Ferreira Folgado"
       }
     ]
   },
